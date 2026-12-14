@@ -1,0 +1,1204 @@
+{
+  "records": [
+    {
+      "patient_id": "P002",
+      "record_id": "PHR002",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P003",
+      "record_id": "PHR003",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P004",
+      "record_id": "PHR004",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P005",
+      "record_id": "PHR005",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P006",
+      "record_id": "PHR006",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P007",
+      "record_id": "PHR007",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P008",
+      "record_id": "PHR008",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P009",
+      "record_id": "PHR009",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P010",
+      "record_id": "PHR010",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P011",
+      "record_id": "PHR011",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P012",
+      "record_id": "PHR012",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P013",
+      "record_id": "PHR013",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P014",
+      "record_id": "PHR014",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P015",
+      "record_id": "PHR015",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P016",
+      "record_id": "PHR016",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P017",
+      "record_id": "PHR017",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P018",
+      "record_id": "PHR018",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P019",
+      "record_id": "PHR019",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P020",
+      "record_id": "PHR020",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P021",
+      "record_id": "PHR021",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P022",
+      "record_id": "PHR022",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P023",
+      "record_id": "PHR023",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P024",
+      "record_id": "PHR024",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P025",
+      "record_id": "PHR025",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P026",
+      "record_id": "PHR026",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P027",
+      "record_id": "PHR027",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P028",
+      "record_id": "PHR028",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P029",
+      "record_id": "PHR029",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P030",
+      "record_id": "PHR030",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P031",
+      "record_id": "PHR031",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P032",
+      "record_id": "PHR032",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P033",
+      "record_id": "PHR033",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P034",
+      "record_id": "PHR034",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P035",
+      "record_id": "PHR035",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P036",
+      "record_id": "PHR036",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P037",
+      "record_id": "PHR037",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P038",
+      "record_id": "PHR038",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P039",
+      "record_id": "PHR039",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P040",
+      "record_id": "PHR040",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P041",
+      "record_id": "PHR041",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P042",
+      "record_id": "PHR042",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P043",
+      "record_id": "PHR043",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P044",
+      "record_id": "PHR044",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P045",
+      "record_id": "PHR045",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P046",
+      "record_id": "PHR046",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P047",
+      "record_id": "PHR047",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P048",
+      "record_id": "PHR048",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P049",
+      "record_id": "PHR049",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P050",
+      "record_id": "PHR050",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P051",
+      "record_id": "PHR051",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P052",
+      "record_id": "PHR052",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P053",
+      "record_id": "PHR053",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P054",
+      "record_id": "PHR054",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P055",
+      "record_id": "PHR055",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P056",
+      "record_id": "PHR056",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P057",
+      "record_id": "PHR057",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P058",
+      "record_id": "PHR058",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P059",
+      "record_id": "PHR059",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P060",
+      "record_id": "PHR060",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P061",
+      "record_id": "PHR061",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P062",
+      "record_id": "PHR062",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P063",
+      "record_id": "PHR063",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P064",
+      "record_id": "PHR064",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P065",
+      "record_id": "PHR065",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P066",
+      "record_id": "PHR066",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P067",
+      "record_id": "PHR067",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P068",
+      "record_id": "PHR068",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P069",
+      "record_id": "PHR069",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P070",
+      "record_id": "PHR070",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P071",
+      "record_id": "PHR071",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P072",
+      "record_id": "PHR072",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P073",
+      "record_id": "PHR073",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P074",
+      "record_id": "PHR074",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P075",
+      "record_id": "PHR075",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P076",
+      "record_id": "PHR076",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P077",
+      "record_id": "PHR077",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P078",
+      "record_id": "PHR078",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P079",
+      "record_id": "PHR079",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P080",
+      "record_id": "PHR080",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P081",
+      "record_id": "PHR081",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P082",
+      "record_id": "PHR082",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P083",
+      "record_id": "PHR083",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P084",
+      "record_id": "PHR084",
+      "medications": [
+        "Amlodipine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P085",
+      "record_id": "PHR085",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P086",
+      "record_id": "PHR086",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P087",
+      "record_id": "PHR087",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P088",
+      "record_id": "PHR088",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P089",
+      "record_id": "PHR089",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P090",
+      "record_id": "PHR090",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P091",
+      "record_id": "PHR091",
+      "medications": [
+        "Salbutamol"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P092",
+      "record_id": "PHR092",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P093",
+      "record_id": "PHR093",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P094",
+      "record_id": "PHR094",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P095",
+      "record_id": "PHR095",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P096",
+      "record_id": "PHR096",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P097",
+      "record_id": "PHR097",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P098",
+      "record_id": "PHR098",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P099",
+      "record_id": "PHR099",
+      "medications": [
+        "Metformin"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P100",
+      "record_id": "PHR100",
+      "medications": [
+        "Amoxicillin"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P101",
+      "record_id": "PHR101",
+      "medications": [
+        "Levothyroxine"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "prescription_status": "Pending review",
+      "synthetic": true
+    }
+  ]
+}

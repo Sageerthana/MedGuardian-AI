@@ -1,0 +1,804 @@
+{
+  "records": [
+    {
+      "patient_id": "P002",
+      "record_id": "BIL002",
+      "invoice_amount_inr": 3348,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P003",
+      "record_id": "BIL003",
+      "invoice_amount_inr": 9615,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P004",
+      "record_id": "BIL004",
+      "invoice_amount_inr": 11770,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P005",
+      "record_id": "BIL005",
+      "invoice_amount_inr": 2001,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P006",
+      "record_id": "BIL006",
+      "invoice_amount_inr": 9248,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P007",
+      "record_id": "BIL007",
+      "invoice_amount_inr": 2332,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P008",
+      "record_id": "BIL008",
+      "invoice_amount_inr": 15535,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P009",
+      "record_id": "BIL009",
+      "invoice_amount_inr": 2043,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P010",
+      "record_id": "BIL010",
+      "invoice_amount_inr": 876,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P011",
+      "record_id": "BIL011",
+      "invoice_amount_inr": 24082,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P012",
+      "record_id": "BIL012",
+      "invoice_amount_inr": 17878,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P013",
+      "record_id": "BIL013",
+      "invoice_amount_inr": 3080,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P014",
+      "record_id": "BIL014",
+      "invoice_amount_inr": 7440,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P015",
+      "record_id": "BIL015",
+      "invoice_amount_inr": 19777,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P016",
+      "record_id": "BIL016",
+      "invoice_amount_inr": 8298,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P017",
+      "record_id": "BIL017",
+      "invoice_amount_inr": 12109,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P018",
+      "record_id": "BIL018",
+      "invoice_amount_inr": 5093,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P019",
+      "record_id": "BIL019",
+      "invoice_amount_inr": 983,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P020",
+      "record_id": "BIL020",
+      "invoice_amount_inr": 9190,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P021",
+      "record_id": "BIL021",
+      "invoice_amount_inr": 10776,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P022",
+      "record_id": "BIL022",
+      "invoice_amount_inr": 8207,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P023",
+      "record_id": "BIL023",
+      "invoice_amount_inr": 9203,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P024",
+      "record_id": "BIL024",
+      "invoice_amount_inr": 9190,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P025",
+      "record_id": "BIL025",
+      "invoice_amount_inr": 21929,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P026",
+      "record_id": "BIL026",
+      "invoice_amount_inr": 7401,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P027",
+      "record_id": "BIL027",
+      "invoice_amount_inr": 11429,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P028",
+      "record_id": "BIL028",
+      "invoice_amount_inr": 5384,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P029",
+      "record_id": "BIL029",
+      "invoice_amount_inr": 3868,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P030",
+      "record_id": "BIL030",
+      "invoice_amount_inr": 11385,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P031",
+      "record_id": "BIL031",
+      "invoice_amount_inr": 15583,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P032",
+      "record_id": "BIL032",
+      "invoice_amount_inr": 21520,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P033",
+      "record_id": "BIL033",
+      "invoice_amount_inr": 10778,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P034",
+      "record_id": "BIL034",
+      "invoice_amount_inr": 22265,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P035",
+      "record_id": "BIL035",
+      "invoice_amount_inr": 22288,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P036",
+      "record_id": "BIL036",
+      "invoice_amount_inr": 21953,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P037",
+      "record_id": "BIL037",
+      "invoice_amount_inr": 11483,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P038",
+      "record_id": "BIL038",
+      "invoice_amount_inr": 2886,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P039",
+      "record_id": "BIL039",
+      "invoice_amount_inr": 3992,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P040",
+      "record_id": "BIL040",
+      "invoice_amount_inr": 17904,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P041",
+      "record_id": "BIL041",
+      "invoice_amount_inr": 17581,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P042",
+      "record_id": "BIL042",
+      "invoice_amount_inr": 3140,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P043",
+      "record_id": "BIL043",
+      "invoice_amount_inr": 7277,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P044",
+      "record_id": "BIL044",
+      "invoice_amount_inr": 14230,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P045",
+      "record_id": "BIL045",
+      "invoice_amount_inr": 4682,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P046",
+      "record_id": "BIL046",
+      "invoice_amount_inr": 15399,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P047",
+      "record_id": "BIL047",
+      "invoice_amount_inr": 21803,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P048",
+      "record_id": "BIL048",
+      "invoice_amount_inr": 18980,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P049",
+      "record_id": "BIL049",
+      "invoice_amount_inr": 12798,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P050",
+      "record_id": "BIL050",
+      "invoice_amount_inr": 14537,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P051",
+      "record_id": "BIL051",
+      "invoice_amount_inr": 24545,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P052",
+      "record_id": "BIL052",
+      "invoice_amount_inr": 15727,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P053",
+      "record_id": "BIL053",
+      "invoice_amount_inr": 20034,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P054",
+      "record_id": "BIL054",
+      "invoice_amount_inr": 16583,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P055",
+      "record_id": "BIL055",
+      "invoice_amount_inr": 14442,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P056",
+      "record_id": "BIL056",
+      "invoice_amount_inr": 23115,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P057",
+      "record_id": "BIL057",
+      "invoice_amount_inr": 963,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P058",
+      "record_id": "BIL058",
+      "invoice_amount_inr": 14933,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P059",
+      "record_id": "BIL059",
+      "invoice_amount_inr": 5471,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P060",
+      "record_id": "BIL060",
+      "invoice_amount_inr": 10243,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P061",
+      "record_id": "BIL061",
+      "invoice_amount_inr": 5629,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P062",
+      "record_id": "BIL062",
+      "invoice_amount_inr": 15377,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P063",
+      "record_id": "BIL063",
+      "invoice_amount_inr": 2839,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P064",
+      "record_id": "BIL064",
+      "invoice_amount_inr": 16680,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P065",
+      "record_id": "BIL065",
+      "invoice_amount_inr": 19348,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P066",
+      "record_id": "BIL066",
+      "invoice_amount_inr": 16612,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P067",
+      "record_id": "BIL067",
+      "invoice_amount_inr": 22211,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P068",
+      "record_id": "BIL068",
+      "invoice_amount_inr": 537,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P069",
+      "record_id": "BIL069",
+      "invoice_amount_inr": 9938,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P070",
+      "record_id": "BIL070",
+      "invoice_amount_inr": 4217,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P071",
+      "record_id": "BIL071",
+      "invoice_amount_inr": 6745,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P072",
+      "record_id": "BIL072",
+      "invoice_amount_inr": 16370,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P073",
+      "record_id": "BIL073",
+      "invoice_amount_inr": 23608,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P074",
+      "record_id": "BIL074",
+      "invoice_amount_inr": 1002,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P075",
+      "record_id": "BIL075",
+      "invoice_amount_inr": 12952,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P076",
+      "record_id": "BIL076",
+      "invoice_amount_inr": 21266,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P077",
+      "record_id": "BIL077",
+      "invoice_amount_inr": 8501,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P078",
+      "record_id": "BIL078",
+      "invoice_amount_inr": 15610,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P079",
+      "record_id": "BIL079",
+      "invoice_amount_inr": 10302,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P080",
+      "record_id": "BIL080",
+      "invoice_amount_inr": 10195,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P081",
+      "record_id": "BIL081",
+      "invoice_amount_inr": 8712,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P082",
+      "record_id": "BIL082",
+      "invoice_amount_inr": 14115,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P083",
+      "record_id": "BIL083",
+      "invoice_amount_inr": 4273,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P084",
+      "record_id": "BIL084",
+      "invoice_amount_inr": 22547,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P085",
+      "record_id": "BIL085",
+      "invoice_amount_inr": 20491,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P086",
+      "record_id": "BIL086",
+      "invoice_amount_inr": 16642,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P087",
+      "record_id": "BIL087",
+      "invoice_amount_inr": 14094,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P088",
+      "record_id": "BIL088",
+      "invoice_amount_inr": 22968,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P089",
+      "record_id": "BIL089",
+      "invoice_amount_inr": 21454,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P090",
+      "record_id": "BIL090",
+      "invoice_amount_inr": 11266,
+      "insurance_status": "Insured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P091",
+      "record_id": "BIL091",
+      "invoice_amount_inr": 986,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P092",
+      "record_id": "BIL092",
+      "invoice_amount_inr": 16105,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P093",
+      "record_id": "BIL093",
+      "invoice_amount_inr": 13660,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P094",
+      "record_id": "BIL094",
+      "invoice_amount_inr": 21244,
+      "insurance_status": "Uninsured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P095",
+      "record_id": "BIL095",
+      "invoice_amount_inr": 15296,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P096",
+      "record_id": "BIL096",
+      "invoice_amount_inr": 5501,
+      "insurance_status": "Uninsured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P097",
+      "record_id": "BIL097",
+      "invoice_amount_inr": 11301,
+      "insurance_status": "Insured",
+      "payment_status": "Pending",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P098",
+      "record_id": "BIL098",
+      "invoice_amount_inr": 4046,
+      "insurance_status": "Uninsured",
+      "payment_status": "Partially paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P099",
+      "record_id": "BIL099",
+      "invoice_amount_inr": 9263,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P100",
+      "record_id": "BIL100",
+      "invoice_amount_inr": 5148,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    },
+    {
+      "patient_id": "P101",
+      "record_id": "BIL101",
+      "invoice_amount_inr": 19098,
+      "insurance_status": "Insured",
+      "payment_status": "Paid",
+      "synthetic": true
+    }
+  ]
+}

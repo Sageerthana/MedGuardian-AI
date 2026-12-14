@@ -1,0 +1,1958 @@
+{
+  "records": [
+    {
+      "patient_id": "P002",
+      "record_id": "CLN002",
+      "name": "Aryan Maharaj",
+      "age": 53,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.7,
+        "HbA1c_percent": 9.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P003",
+      "record_id": "CLN003",
+      "name": "Udant Dewan",
+      "age": 45,
+      "sex": "Male",
+      "blood_group": "A+",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.9,
+        "HbA1c_percent": 7.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P004",
+      "record_id": "CLN004",
+      "name": "Gagan Sami",
+      "age": 53,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Anemia"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.7,
+        "HbA1c_percent": 6.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P005",
+      "record_id": "CLN005",
+      "name": "Ayushman Chander",
+      "age": 33,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Anemia",
+        "Asthma"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.0,
+        "HbA1c_percent": 8.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P006",
+      "record_id": "CLN006",
+      "name": "Viraj Tiwari",
+      "age": 30,
+      "sex": "Female",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.6,
+        "HbA1c_percent": 5.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P007",
+      "record_id": "CLN007",
+      "name": "Rushil Saini",
+      "age": 49,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.8,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P008",
+      "record_id": "CLN008",
+      "name": "Saumya Mall",
+      "age": 52,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypertension",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.8,
+        "HbA1c_percent": 9.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P009",
+      "record_id": "CLN009",
+      "name": "Nathaniel Sami",
+      "age": 51,
+      "sex": "Female",
+      "blood_group": "O+",
+      "medical_history": [
+        "Hypertension",
+        "Anemia"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.6,
+        "HbA1c_percent": 5.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P010",
+      "record_id": "CLN010",
+      "name": "Arunima Dugal",
+      "age": 26,
+      "sex": "Female",
+      "blood_group": "O+",
+      "medical_history": [
+        "Anemia",
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.8,
+        "HbA1c_percent": 9.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P011",
+      "record_id": "CLN011",
+      "name": "Gayathri Chaudry",
+      "age": 32,
+      "sex": "Female",
+      "blood_group": "O+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.0,
+        "HbA1c_percent": 8.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P012",
+      "record_id": "CLN012",
+      "name": "Lajita Chatterjee",
+      "age": 31,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.3,
+        "HbA1c_percent": 7.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P013",
+      "record_id": "CLN013",
+      "name": "Hemangini Lalla",
+      "age": 20,
+      "sex": "Male",
+      "blood_group": "AB-",
+      "medical_history": [
+        "Hypertension",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.7,
+        "HbA1c_percent": 7.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P014",
+      "record_id": "CLN014",
+      "name": "Tripti Yadav",
+      "age": 34,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.7,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P015",
+      "record_id": "CLN015",
+      "name": "Kritika Brar",
+      "age": 65,
+      "sex": "Female",
+      "blood_group": "O-",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.6,
+        "HbA1c_percent": 6.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P016",
+      "record_id": "CLN016",
+      "name": "Janaki Handa",
+      "age": 27,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.0,
+        "HbA1c_percent": 4.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P017",
+      "record_id": "CLN017",
+      "name": "Chakradev Kari",
+      "age": 34,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypothyroidism",
+        "Hypertension"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.7,
+        "HbA1c_percent": 8.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P018",
+      "record_id": "CLN018",
+      "name": "Fariq Kaul",
+      "age": 30,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.3,
+        "HbA1c_percent": 7.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P019",
+      "record_id": "CLN019",
+      "name": "Lajita Mall",
+      "age": 49,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.6,
+        "HbA1c_percent": 7.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P020",
+      "record_id": "CLN020",
+      "name": "Janya Gaba",
+      "age": 80,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.7,
+        "HbA1c_percent": 9.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P021",
+      "record_id": "CLN021",
+      "name": "Isha Kadakia",
+      "age": 80,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypertension",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.1,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P022",
+      "record_id": "CLN022",
+      "name": "Ekbal Garg",
+      "age": 85,
+      "sex": "Male",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.5,
+        "HbA1c_percent": 4.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P023",
+      "record_id": "CLN023",
+      "name": "Nihal Shere",
+      "age": 23,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.7,
+        "HbA1c_percent": 6.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P024",
+      "record_id": "CLN024",
+      "name": "Anamika Kanda",
+      "age": 58,
+      "sex": "Male",
+      "blood_group": "A+",
+      "medical_history": [
+        "Anemia",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.5,
+        "HbA1c_percent": 5.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P025",
+      "record_id": "CLN025",
+      "name": "Daksh Karnik",
+      "age": 65,
+      "sex": "Female",
+      "blood_group": "B+",
+      "medical_history": [
+        "Anemia",
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.3,
+        "HbA1c_percent": 9.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P026",
+      "record_id": "CLN026",
+      "name": "Diya Rattan",
+      "age": 35,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.1,
+        "HbA1c_percent": 6.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P027",
+      "record_id": "CLN027",
+      "name": "Dominic Kakar",
+      "age": 80,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.8,
+        "HbA1c_percent": 4.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P028",
+      "record_id": "CLN028",
+      "name": "Simon Tata",
+      "age": 74,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.6,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P029",
+      "record_id": "CLN029",
+      "name": "Tara Dhar",
+      "age": 34,
+      "sex": "Male",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.5,
+        "HbA1c_percent": 5.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P030",
+      "record_id": "CLN030",
+      "name": "Liam Koshy",
+      "age": 37,
+      "sex": "Male",
+      "blood_group": "B+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.2,
+        "HbA1c_percent": 8.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P031",
+      "record_id": "CLN031",
+      "name": "Priya Rastogi",
+      "age": 38,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.6,
+        "HbA1c_percent": 9.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P032",
+      "record_id": "CLN032",
+      "name": "Theodore Devi",
+      "age": 21,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Asthma",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.8,
+        "HbA1c_percent": 6.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P033",
+      "record_id": "CLN033",
+      "name": "Gavin Batta",
+      "age": 32,
+      "sex": "Female",
+      "blood_group": "B+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Anemia"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.2,
+        "HbA1c_percent": 6.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P034",
+      "record_id": "CLN034",
+      "name": "Michael Dutta",
+      "age": 42,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.5,
+        "HbA1c_percent": 4.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P035",
+      "record_id": "CLN035",
+      "name": "Devansh Rajan",
+      "age": 56,
+      "sex": "Female",
+      "blood_group": "O+",
+      "medical_history": [
+        "Hypothyroidism",
+        "Asthma"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.9,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P036",
+      "record_id": "CLN036",
+      "name": "Upadhriti Wadhwa",
+      "age": 56,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.0,
+        "HbA1c_percent": 7.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P037",
+      "record_id": "CLN037",
+      "name": "Advay Contractor",
+      "age": 45,
+      "sex": "Female",
+      "blood_group": "B+",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.6,
+        "HbA1c_percent": 8.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P038",
+      "record_id": "CLN038",
+      "name": "Harini Choudhury",
+      "age": 43,
+      "sex": "Male",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.9,
+        "HbA1c_percent": 7.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P039",
+      "record_id": "CLN039",
+      "name": "Radhika Dugar",
+      "age": 81,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.2,
+        "HbA1c_percent": 9.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P040",
+      "record_id": "CLN040",
+      "name": "Aarush Lall",
+      "age": 77,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.9,
+        "HbA1c_percent": 7.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P041",
+      "record_id": "CLN041",
+      "name": "Yashica Cherian",
+      "age": 75,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.9,
+        "HbA1c_percent": 6.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P042",
+      "record_id": "CLN042",
+      "name": "Yashica Issac",
+      "age": 74,
+      "sex": "Male",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.4,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P043",
+      "record_id": "CLN043",
+      "name": "Kashvi Edwin",
+      "age": 37,
+      "sex": "Male",
+      "blood_group": "A-",
+      "medical_history": [
+        "Hypothyroidism",
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.8,
+        "HbA1c_percent": 6.8
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P044",
+      "record_id": "CLN044",
+      "name": "Ekiya Suresh",
+      "age": 66,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Asthma",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.0,
+        "HbA1c_percent": 9.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P045",
+      "record_id": "CLN045",
+      "name": "Isaac Patil",
+      "age": 73,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Asthma",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.1,
+        "HbA1c_percent": 9.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P046",
+      "record_id": "CLN046",
+      "name": "Wriddhish Bhardwaj",
+      "age": 72,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.8,
+        "HbA1c_percent": 6.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P047",
+      "record_id": "CLN047",
+      "name": "Farhan Chada",
+      "age": 71,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Anemia"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 16.0,
+        "HbA1c_percent": 6.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P048",
+      "record_id": "CLN048",
+      "name": "Ekapad Walia",
+      "age": 49,
+      "sex": "Male",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.9,
+        "HbA1c_percent": 8.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P049",
+      "record_id": "CLN049",
+      "name": "Kabir Soman",
+      "age": 39,
+      "sex": "Male",
+      "blood_group": "B+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Anemia"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.5,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P050",
+      "record_id": "CLN050",
+      "name": "Alka Wable",
+      "age": 49,
+      "sex": "Male",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.5,
+        "HbA1c_percent": 6.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P051",
+      "record_id": "CLN051",
+      "name": "Siddharth Zacharia",
+      "age": 71,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Asthma",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.0,
+        "HbA1c_percent": 6.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P052",
+      "record_id": "CLN052",
+      "name": "Devika Rastogi",
+      "age": 73,
+      "sex": "Female",
+      "blood_group": "AB-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.0,
+        "HbA1c_percent": 7.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P053",
+      "record_id": "CLN053",
+      "name": "Raksha Varughese",
+      "age": 59,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.6,
+        "HbA1c_percent": 6.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P054",
+      "record_id": "CLN054",
+      "name": "Jai Kota",
+      "age": 42,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypothyroidism",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.8,
+        "HbA1c_percent": 8.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P055",
+      "record_id": "CLN055",
+      "name": "Devansh Nigam",
+      "age": 46,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Anemia",
+        "Asthma"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.3,
+        "HbA1c_percent": 7.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P056",
+      "record_id": "CLN056",
+      "name": "Victor Kannan",
+      "age": 57,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.2,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P057",
+      "record_id": "CLN057",
+      "name": "Ekavir Bhargava",
+      "age": 53,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.6,
+        "HbA1c_percent": 5.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P058",
+      "record_id": "CLN058",
+      "name": "Ekansh Balay",
+      "age": 55,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.0,
+        "HbA1c_percent": 7.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P059",
+      "record_id": "CLN059",
+      "name": "Ekavir Varkey",
+      "age": 79,
+      "sex": "Male",
+      "blood_group": "A-",
+      "medical_history": [
+        "Hypothyroidism",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.0,
+        "HbA1c_percent": 8.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P060",
+      "record_id": "CLN060",
+      "name": "Arya Sunder",
+      "age": 49,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.7,
+        "HbA1c_percent": 9.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P061",
+      "record_id": "CLN061",
+      "name": "Kevin Solanki",
+      "age": 30,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.7,
+        "HbA1c_percent": 7.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P062",
+      "record_id": "CLN062",
+      "name": "Urvashi Ray",
+      "age": 78,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.9,
+        "HbA1c_percent": 8.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P063",
+      "record_id": "CLN063",
+      "name": "Girindra Chatterjee",
+      "age": 43,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.4,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P064",
+      "record_id": "CLN064",
+      "name": "Irya Sampath",
+      "age": 54,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Asthma",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.6,
+        "HbA1c_percent": 7.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P065",
+      "record_id": "CLN065",
+      "name": "Unni Bhagat",
+      "age": 59,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.7,
+        "HbA1c_percent": 9.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P066",
+      "record_id": "CLN066",
+      "name": "Darsh Rau",
+      "age": 23,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Asthma",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 16.0,
+        "HbA1c_percent": 6.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P067",
+      "record_id": "CLN067",
+      "name": "Ikbal Kothari",
+      "age": 60,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.9,
+        "HbA1c_percent": 7.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P068",
+      "record_id": "CLN068",
+      "name": "Ranveer Yadav",
+      "age": 29,
+      "sex": "Female",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.1,
+        "HbA1c_percent": 9.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P069",
+      "record_id": "CLN069",
+      "name": "Logan Sami",
+      "age": 84,
+      "sex": "Female",
+      "blood_group": "O-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.9,
+        "HbA1c_percent": 5.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P070",
+      "record_id": "CLN070",
+      "name": "Arya Shere",
+      "age": 21,
+      "sex": "Male",
+      "blood_group": "B+",
+      "medical_history": [
+        "Anemia",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.9,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P071",
+      "record_id": "CLN071",
+      "name": "Faqid Savant",
+      "age": 55,
+      "sex": "Female",
+      "blood_group": "O+",
+      "medical_history": [
+        "Hypothyroidism",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.2,
+        "HbA1c_percent": 5.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P072",
+      "record_id": "CLN072",
+      "name": "Chandresh Zachariah",
+      "age": 61,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Asthma",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.1,
+        "HbA1c_percent": 7.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P073",
+      "record_id": "CLN073",
+      "name": "Girik Khalsa",
+      "age": 59,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypertension",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.3,
+        "HbA1c_percent": 8.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P074",
+      "record_id": "CLN074",
+      "name": "Niharika Sunder",
+      "age": 22,
+      "sex": "Male",
+      "blood_group": "AB-",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.7,
+        "HbA1c_percent": 9.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P075",
+      "record_id": "CLN075",
+      "name": "Tanay Rattan",
+      "age": 78,
+      "sex": "Female",
+      "blood_group": "AB-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.0,
+        "HbA1c_percent": 9.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P076",
+      "record_id": "CLN076",
+      "name": "Nitesh Raghavan",
+      "age": 22,
+      "sex": "Male",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypertension",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.0,
+        "HbA1c_percent": 5.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P077",
+      "record_id": "CLN077",
+      "name": "Madhavi Lanka",
+      "age": 21,
+      "sex": "Male",
+      "blood_group": "AB-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.5,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P078",
+      "record_id": "CLN078",
+      "name": "Bhavika Sampath",
+      "age": 40,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.4,
+        "HbA1c_percent": 5.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P079",
+      "record_id": "CLN079",
+      "name": "Mohammed Gupta",
+      "age": 77,
+      "sex": "Female",
+      "blood_group": "B+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.6,
+        "HbA1c_percent": 9.9
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P080",
+      "record_id": "CLN080",
+      "name": "Teerth Bhardwaj",
+      "age": 56,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.7,
+        "HbA1c_percent": 6.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P081",
+      "record_id": "CLN081",
+      "name": "Dipta Bhandari",
+      "age": 19,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Hypertension",
+        "Asthma"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.5,
+        "HbA1c_percent": 5.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P082",
+      "record_id": "CLN082",
+      "name": "Vansha Thakkar",
+      "age": 57,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypertension",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.4,
+        "HbA1c_percent": 6.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P083",
+      "record_id": "CLN083",
+      "name": "Dakshesh Trivedi",
+      "age": 64,
+      "sex": "Female",
+      "blood_group": "B+",
+      "medical_history": [
+        "Hypothyroidism",
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.2,
+        "HbA1c_percent": 6.4
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P084",
+      "record_id": "CLN084",
+      "name": "Quincy Biswas",
+      "age": 68,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.8,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P085",
+      "record_id": "CLN085",
+      "name": "Wahab Raval",
+      "age": 31,
+      "sex": "Male",
+      "blood_group": "O-",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.2,
+        "HbA1c_percent": 7.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P086",
+      "record_id": "CLN086",
+      "name": "Yatin Baral",
+      "age": 56,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.6,
+        "HbA1c_percent": 6.2
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P087",
+      "record_id": "CLN087",
+      "name": "Oni Virk",
+      "age": 35,
+      "sex": "Female",
+      "blood_group": "O-",
+      "medical_history": [
+        "Anemia",
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.1,
+        "HbA1c_percent": 8.5
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P088",
+      "record_id": "CLN088",
+      "name": "Advika Jayaraman",
+      "age": 22,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypothyroidism",
+        "Hypertension"
+      ],
+      "allergies": [
+        "No known allergies"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.0,
+        "HbA1c_percent": 5.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P089",
+      "record_id": "CLN089",
+      "name": "William Lanka",
+      "age": 68,
+      "sex": "Female",
+      "blood_group": "B-",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.6,
+        "HbA1c_percent": 5.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P090",
+      "record_id": "CLN090",
+      "name": "Karan Mital",
+      "age": 34,
+      "sex": "Male",
+      "blood_group": "A-",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.5,
+        "HbA1c_percent": 9.3
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P091",
+      "record_id": "CLN091",
+      "name": "Diya Bora",
+      "age": 36,
+      "sex": "Male",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.6,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P092",
+      "record_id": "CLN092",
+      "name": "Tara Chaudhry",
+      "age": 40,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypothyroidism"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 12.7,
+        "HbA1c_percent": 8.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P093",
+      "record_id": "CLN093",
+      "name": "Tanay Toor",
+      "age": 82,
+      "sex": "Male",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypothyroidism",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.4,
+        "HbA1c_percent": 7.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P094",
+      "record_id": "CLN094",
+      "name": "Kevin Palla",
+      "age": 74,
+      "sex": "Male",
+      "blood_group": "A-",
+      "medical_history": [
+        "Anemia",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 9.5,
+        "HbA1c_percent": 6.0
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P095",
+      "record_id": "CLN095",
+      "name": "Yash Pingle",
+      "age": 82,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 14.0,
+        "HbA1c_percent": 5.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P096",
+      "record_id": "CLN096",
+      "name": "Nakul Sarma",
+      "age": 69,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Hypothyroidism",
+        "Asthma"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.7,
+        "HbA1c_percent": 6.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P097",
+      "record_id": "CLN097",
+      "name": "Abhiram Mistry",
+      "age": 29,
+      "sex": "Female",
+      "blood_group": "A-",
+      "medical_history": [
+        "Hypertension",
+        "Type 2 diabetes"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.1,
+        "HbA1c_percent": 7.6
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P098",
+      "record_id": "CLN098",
+      "name": "Krish Lalla",
+      "age": 24,
+      "sex": "Female",
+      "blood_group": "AB+",
+      "medical_history": [
+        "Type 2 diabetes",
+        "Hypertension"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 10.1,
+        "HbA1c_percent": null
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P099",
+      "record_id": "CLN099",
+      "name": "Hredhaan Dugal",
+      "age": 53,
+      "sex": "Male",
+      "blood_group": "O+",
+      "medical_history": [
+        "Anemia"
+      ],
+      "allergies": [
+        "Aspirin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 15.5,
+        "HbA1c_percent": 9.1
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P100",
+      "record_id": "CLN100",
+      "name": "Baghyawati Kade",
+      "age": 61,
+      "sex": "Female",
+      "blood_group": "A+",
+      "medical_history": [
+        "Hypertension"
+      ],
+      "allergies": [
+        "Penicillin"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 13.0,
+        "HbA1c_percent": 6.7
+      },
+      "synthetic": true
+    },
+    {
+      "patient_id": "P101",
+      "record_id": "CLN101",
+      "name": "Samar Lalla",
+      "age": 71,
+      "sex": "Female",
+      "blood_group": "AB-",
+      "medical_history": [
+        "Asthma"
+      ],
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "lab_results": {
+        "hemoglobin_g_dl": 11.2,
+        "HbA1c_percent": 6.3
+      },
+      "synthetic": true
+    }
+  ]
+}

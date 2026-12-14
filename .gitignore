@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.zip
+*.bak
+*_backup.py
+*_before_*.py
+theme_backup.toml
+/evaluation/*
+!/evaluation/ground_truth.json

@@ -1,0 +1,504 @@
+{
+  "records": [
+    {
+      "patient_id": "P002",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P003",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P004",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P005",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P006",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P007",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P008",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P009",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P010",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P011",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P012",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P013",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P014",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P015",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P016",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P017",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P018",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P019",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P020",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P021",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P022",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P023",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P024",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P025",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P026",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P027",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P028",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P029",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P030",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P031",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P032",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P033",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P034",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P035",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P036",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P037",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P038",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P039",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P040",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P041",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P042",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P043",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P044",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P045",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P046",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P047",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P048",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P049",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P050",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P051",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P052",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P053",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P054",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P055",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P056",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P057",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P058",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P059",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P060",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P061",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P062",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P063",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P064",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P065",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P066",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P067",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P068",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P069",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P070",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P071",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P072",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P073",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P074",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P075",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P076",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P077",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P078",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P079",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P080",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P081",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P082",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P083",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P084",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P085",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P086",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P087",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P088",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P089",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P090",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P091",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P092",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P093",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P094",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P095",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P096",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P097",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P098",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": true
+    },
+    {
+      "patient_id": "P099",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P100",
+      "potential_allergy_conflict": true,
+      "missing_HbA1c": false
+    },
+    {
+      "patient_id": "P101",
+      "potential_allergy_conflict": false,
+      "missing_HbA1c": false
+    }
+  ]
+}
