@@ -40,7 +40,7 @@ Meko MCP supplies artifact retrieval/storage, memory search/write and conversati
 | Exact-artifact first run | 99/100 |
 | Cumulative after individual P052 retry | 100/100 |
 | Artifact integration offline tests | 12/12 |
-| Decision Evolution offline tests | 11/11 |
+| Decision Evolution offline tests (persistent registry patch) | 14/14 |
 | Live governance tests | 7/7 |
 | Governed artifact tests | 10/10 |
 
@@ -75,6 +75,30 @@ python -m streamlit run app.py
 
 Visit the local address printed by Streamlit. The original benchmark reports and saved demonstration cases are private runtime files and are not included in the public export. Analytics can show newly generated reports; the historical comparison is available in the original development environment. To reproduce evaluation in your own workspace, run `python evaluate_system.py --full` after provisioning. Exact prior results are not guaranteed. The export includes the synthetic source data and ground truth only after the owner opts in and the exporter validates their basic structure.
 
+### Streamlit Community Cloud configuration
+
+The app reads configuration from either local environment variables / `.env` or top-level Streamlit Cloud Secrets. Configure these keys in the app's **Settings → Secrets** panel; never put real values in GitHub:
+
+```toml
+MEKO_API_KEY = "your-private-key"
+MEKO_MCP_URL = "https://mcp.mekodata.ai/mcp"
+MEKO_CLINICAL_DATAPACK_ID = "your-clinical-datapack-id"
+MEKO_PHARMACY_DATAPACK_ID = "your-pharmacy-datapack-id"
+MEKO_BILLING_DATAPACK_ID = "your-billing-datapack-id"
+MEDGUARDIAN_RETRIEVAL = "artifact"
+```
+
+### One-time Decision Evolution history migration
+
+The private `decision_evolution_index.json` is deliberately excluded from GitHub. To restore the original saved cases on a new host, run the migration script once from the `MedGuardian-Public` folder on the original development computer. Point it at the original private `.env` and index:
+
+```powershell
+python migrate_evolution_registry.py --env-file "C:\path\to\MedGuardian-AI\.env" --index-file "C:\path\to\MedGuardian-AI\evaluation\decision_evolution_index.json"
+```
+
+The script uploads a versioned registry artifact and a discoverable pointer to the configured clinical Meko datapack. It does not modify or publish the local index. The deployed app then reads the registry from Meko rather than depending on Streamlit's local filesystem. Keep the original index as a private backup; do not commit it.
+
+
 ## Demonstration
 
 1. Patients: retrieve P010; inspect the potential medication-allergy conflict and supporting evidence.
@@ -87,7 +111,7 @@ Visit the local address printed by Streamlit. The original benchmark reports and
 
 - Fictional patient records only. Limited rules, no diagnosis or treatment authorization, no real-world clinical validation.
 - An owner credential backs the application. Roles are enforced in the Python gateway, not independent agent credentials or visitor authentication. A public source repository does **not** imply a safe public live deployment.
-- Keep registry files, local decision-case index, raw reports, audit logs and secrets private. Back up the local index to preserve access to saved Meko snapshots. A fresh host cannot restore the original history from a patient ID alone.
+- Keep the original local decision-case index, raw reports, audit logs and secrets private. The one-time migration stores the case-reference registry as a Meko artifact in the clinical datapack; the local index remains the recovery backup. A fresh host cannot reconstruct the original history from a patient ID alone.
 - Do not expose this owner-backed, single-user prototype to anonymous internet users. Use local demonstration/recorded video or a controlled, authenticated deployment with persistent storage. Do not assume the UI navigation is security.
 - Memory write acceptance is not proof of recall; a verified handoff is a separate check. Partial remote writes and concurrent edits are not production-hardened.
 

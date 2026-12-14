@@ -4,6 +4,8 @@ import json
 import re
 import os
 
+from settings import get_setting
+
 from meko_client import meko_session
 from patient_retrieval import extract_response
 from patient_guard import filter_patient_records
@@ -223,7 +225,7 @@ async def get_knowledge_context(
 
 
 def retrieval_mode():
-    mode = os.getenv("MEDGUARDIAN_RETRIEVAL", "artifact").strip().lower()
+    mode = str(get_setting("MEDGUARDIAN_RETRIEVAL", "artifact")).strip().lower()
     if mode not in {"artifact", "knowledge"}:
         raise ValueError("MEDGUARDIAN_RETRIEVAL must be artifact or knowledge")
     return mode

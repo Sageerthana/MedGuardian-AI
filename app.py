@@ -8,13 +8,14 @@ from pathlib import Path
 
 import streamlit as st
 
+st.set_page_config(page_title="MedGuardian AI | Patient intelligence", layout="wide", initial_sidebar_state="collapsed")
+
 from meko_client import meko_session
 from orchestrator import clinical_workflow, billing_workflow
 from context_engine import retrieval_mode
 from structured_context import active_registry_path
 from security_gateway import SecurityGateway
 
-st.set_page_config(page_title="MedGuardian AI | Patient intelligence", layout="wide", initial_sidebar_state="collapsed")
 ROOT = Path(__file__).resolve().parent
 EVAL = ROOT / "evaluation"
 AUDIT = EVAL / "security_audit.jsonl"

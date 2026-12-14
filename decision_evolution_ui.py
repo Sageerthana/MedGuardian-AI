@@ -5,6 +5,7 @@ import html
 
 import streamlit as st
 from meko_client import meko_session
+from settings import get_setting
 import decision_evolution as de
 
 LABELS = {'clinical_allergies':'Clinical allergy record','pharmacy_allergies':'Pharmacy allergy record',
@@ -33,10 +34,18 @@ def invoke(fn,*args):
 
 def action(fn,*args):
     try:
+        st.session_state.ev_last_action_error = False
         return invoke(fn,*args)
     except Exception as exc:
-        # Avoid exposing credentials or upstream response contents in browser.
-        st.error(f'Operation not completed ({type(exc).__name__}). Reload saved case before retrying. A remote write may have partially succeeded.')
+        # Show a useful diagnostic while redacting the owner credential.
+        detail = str(exc).strip() or 'No additional error details were returned.'
+        secret = get_setting('MEKO_API_KEY')
+        if secret:
+            detail = detail.replace(secret, '[REDACTED]')
+        detail = detail[:350]
+        st.session_state.ev_last_action_error = True
+        st.error(f'Operation not completed ({type(exc).__name__}): {detail}')
+        st.caption('If a remote write was attempted, reload the saved case before retrying it.')
         return None
 
 
@@ -82,10 +91,12 @@ def render():
     st.markdown('''<style>.ev-step{box-sizing:border-box;min-height:100px;padding:12px 14px;background:#F0FDFA;border:1px solid #CCFBF1;border-radius:14px;color:#0F766E;font-size:.96rem;font-weight:600}.ev-step span{display:block;color:#475569;font-weight:400;font-size:.86rem;margin-top:.3rem}</style>''',unsafe_allow_html=True)
     for col,(n,t) in zip(st.columns(4), [('01 · Baseline','Check patient records'),('02 · Review','Save the first review'),('03 · Change','Find reviews needing attention'),('04 · Handoff','Share a limited review summary')]):
         col.markdown(f'<div class="ev-step">{n}<span>{t}</span></div>',unsafe_allow_html=True)
-    try:
-        cases=de.load_index()
-    except Exception:
-        st.error('Local case reference index cannot be read. Do not overwrite it.'); return
+    cases=action(de.load_index)
+    if cases is None:
+        if not st.session_state.get('ev_last_action_error', False):
+            st.warning('The persistent Decision Evolution registry has not been migrated yet.')
+            st.info('Do not start a new case. Run the one-time migration script from your original development computer to restore the saved cases.')
+        return
     if 'ev_case' not in st.session_state: st.session_state.ev_case=None
     if 'ev_view' not in st.session_state: st.session_state.ev_view=None
     if 'ev_handoff' not in st.session_state: st.session_state.ev_handoff=None
@@ -114,7 +125,7 @@ def render():
     if not case_id or not view:
         st.info('Open a saved case to restore its history, or start a new case. Saved reviews are not deleted by refreshing.'); return
     # Stale local index protection, even if another page/session made a change.
-    if de.load_index().get(case_id)!=view['index']:
+    if cases.get(case_id)!=view['index']:
         st.warning('The case changed since it was loaded. Reload before making any decisions.')
         if st.button('Reload active case',use_container_width=True):
             st.session_state.ev_view=action(de.load_case,case_id); st.rerun()

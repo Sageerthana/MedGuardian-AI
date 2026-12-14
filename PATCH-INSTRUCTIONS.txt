@@ -1,0 +1,94 @@
+MEDGUARDIAN PERSISTENCE PATCH — APPLY INSTRUCTIONS
+==================================================
+
+WHAT THIS PATCH CHANGES
+- Reads Meko credentials/datapack IDs from Streamlit Cloud Secrets as well as local .env.
+- Stores the Decision Evolution case-reference index in Meko (artifact + memory pointer).
+- Migrates the existing private local index without changing it.
+- Shows a useful, redacted error message instead of only "ValueError".
+- Does not include .env, API keys, datapack IDs, the private index, or .git metadata.
+
+FILES TO REPLACE
+- app.py
+- config.py
+- context_engine.py
+- decision_evolution.py
+- decision_evolution_ui.py
+- meko_client.py
+- README.md
+- test_decision_evolution.py
+
+NEW FILES
+- settings.py
+- migrate_evolution_registry.py
+
+STEP 1 — BACK UP
+Make a copy of your current MedGuardian-Public folder before extracting this patch.
+Do not change or delete the original MedGuardian-AI folder or its evaluation/decision_evolution_index.json.
+
+STEP 2 — APPLY
+Extract this ZIP directly into:
+C:\Users\sagee\OneDrive\Documents\MedGuardian-Public
+Allow the listed files to be replaced. Do not extract over MedGuardian-AI.
+
+STEP 3 — CHECK STREAMLIT CLOUD SECRETS
+In Streamlit Community Cloud, open your app's Settings → Secrets.
+The following keys must exist at the top level (use your existing real values; do not paste them into chat or GitHub):
+
+MEKO_API_KEY = "..."
+MEKO_MCP_URL = "https://mcp.mekodata.ai/mcp"
+MEKO_CLINICAL_DATAPACK_ID = "..."
+MEKO_PHARMACY_DATAPACK_ID = "..."
+MEKO_BILLING_DATAPACK_ID = "..."
+MEDGUARDIAN_RETRIEVAL = "artifact"
+
+Do not create a public .env or commit .streamlit/secrets.toml.
+
+STEP 4 — MIGRATE THE ORIGINAL INDEX ONCE
+Open PowerShell and run:
+
+Set-Location "C:\Users\sagee\OneDrive\Documents\MedGuardian-Public"
+
+& "C:\Users\sagee\OneDrive\Documents\MedGuardian-AI\.venv\Scripts\python.exe" .\migrate_evolution_registry.py --env-file "C:\Users\sagee\OneDrive\Documents\MedGuardian-AI\.env" --index-file "C:\Users\sagee\OneDrive\Documents\MedGuardian-AI\evaluation\decision_evolution_index.json"
+
+Expected successful output:
+Status: VERIFIED
+Cases preserved: 7
+
+The script uploads the case-reference index to your configured Meko clinical datapack. It does not upload the index to GitHub or alter the local copy.
+
+If it says MIGRATION_SUBMITTED but not VERIFIED, do NOT rerun the upload. Wait briefly and run the same command with --verify-only:
+
+& "C:\Users\sagee\OneDrive\Documents\MedGuardian-AI\.venv\Scripts\python.exe" .\migrate_evolution_registry.py --env-file "C:\Users\sagee\OneDrive\Documents\MedGuardian-AI\.env" --index-file "C:\Users\sagee\OneDrive\Documents\MedGuardian-AI\evaluation\decision_evolution_index.json" --verify-only
+
+Do not continue to deployment until the remote registry verifies.
+
+STEP 5 — UPDATE GITHUB WITH ONLY THESE FILES
+From the MedGuardian-Public folder:
+
+git status --short
+
+git add app.py config.py context_engine.py decision_evolution.py decision_evolution_ui.py meko_client.py settings.py migrate_evolution_registry.py README.md test_decision_evolution.py
+
+git diff --cached --stat
+
+git commit -m "Persist Decision Evolution registry in Meko"
+
+git push origin main
+
+Do not use git add . for this update. Never stage .env, .streamlit/secrets.toml, decision_evolution_index.json, private registries, or audit logs.
+
+STEP 6 — VERIFY THE LIVE APP
+Wait for Streamlit Cloud to finish redeploying. Open Decision Evolution:
+- The saved-case selector should show 7 P010 cases.
+- Two cases should show V3 and 3 saved reviews.
+- Load those two cases and confirm the V1–V3 timeline appears.
+- Only after this succeeds, test Start new P010 case once.
+
+If any operation fails, copy the full error text shown in the page. Do not repeatedly click a write button after an error; a remote write may have partially completed.
+
+TEST STATUS
+- Python syntax checks: passed.
+- 14 Decision Evolution offline tests: passed using a mocked Meko backend.
+- Streamlit Secrets lookup smoke test: passed.
+- Live Meko migration and live Streamlit deployment: not yet run; those require your configured Meko account and Streamlit app.
